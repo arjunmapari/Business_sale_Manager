@@ -1,5 +1,21 @@
 This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
+# Business Sale Manager 📊
+
+**Business Sale Manager** is a personal business management application built to simplify and digitize everyday shop management.
+
+### Key Features
+- 📈 Daily, Monthly, and Yearly Sales Tracking
+- 🏪 Wholesaler Management
+- 🧾 Purchase History and Receipt Storage
+- 💰 Payment and Cheque Records
+- 📷 Upload Receipts and Documents
+- 💬 WhatsApp-style Purchase History
+- 📤 Share Receipts and Transaction Records
+- 🔍 Search and Filter Records
+- 💾 Local Database Storage
+- 📊 Business Reports and Analytics
+
 # Getting Started
 
 > **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
